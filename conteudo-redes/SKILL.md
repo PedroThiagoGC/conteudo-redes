@@ -13,7 +13,8 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 
 | A pessoa pede | Vá para |
 |---|---|
-| Começar do zero, montar o perfil, identidade visual | Início rápido e Etapas 0 a 2 |
+| Começar do zero, "como funciona", quais ferramentas usar | Início rápido (passo de apresentação) e `references/caminhos-e-ferramentas.md` |
+| Montar o perfil, identidade visual | Etapas 0 a 2 |
 | Gerar posts, carrosséis, legendas, PDF de brinde | Etapa 3 (e `references/pauta.md`, `references/arte-dominio-publico.md`) |
 | Vídeo curto de evento com fotos e vídeos da pessoa | Etapa 3b e `references/video-evento.md` |
 | Agendar, publicar, "por que não saiu" | Etapa 4 (e `references/publicacao-vidiq.md`) |
@@ -35,10 +36,11 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 
 ## Início rápido (primeira mensagem)
 
-1. Diga em uma frase o que vai acontecer e rode `python3 -I scripts/verificar_ambiente.py --instalar`. Explique o resultado sem jargão.
-2. Crie a pasta do projeto copiando `modelos/projeto/` (`tema.json`, `agenda.json`, `roteiros/`) e crie `aprendizados/` dentro dela. Se não der para criar arquivos, guarde tudo num documento do projeto.
-3. Faça as perguntas da Etapa 0 (no máximo 4 por vez).
-4. Antes de propor pilares, horários e formatos, consulte a base: `python3 -I scripts/aprendizado.py consultar --base <projeto>/aprendizados/aprendizados.jsonl --central conhecimento/base-central.json --nicho <nicho> --porte <porte>`. Diga o que vem da base central e o que ainda é hipótese.
+1. **Apresente antes de fazer.** Explique em 5 linhas o que a skill faz, mostre a árvore de caminhos e a tabela de ferramentas com o que cada uma faz e quanto custa (preço confirmado no dia, sempre com uma opção grátis) e deixe a pessoa escolher. Mostre o plano em etapas e só siga com o "pode seguir". Guia em `references/caminhos-e-ferramentas.md`. Nunca prenda a pessoa a uma ferramenta.
+2. Diga em uma frase o que vai acontecer e rode `python3 -I scripts/verificar_ambiente.py --instalar`. Explique o resultado sem jargão.
+3. Crie a pasta do projeto copiando `modelos/projeto/` (`tema.json`, `agenda.json`, `roteiros/`) e crie `aprendizados/` dentro dela. Se não der para criar arquivos, guarde tudo num documento do projeto.
+4. Faça as perguntas da Etapa 0 (no máximo 4 por vez).
+5. Antes de propor pilares, horários e formatos, consulte a base: `python3 -I scripts/aprendizado.py consultar --base <projeto>/aprendizados/aprendizados.jsonl --central conhecimento/base-central.json --nicho <nicho> --porte <porte>`. Diga o que vem da base central e o que ainda é hipótese.
 
 ## Operar
 
@@ -66,7 +68,7 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 **Etapa 3b, vídeo curto de evento.** Junte o material, confirme quem é quem nas fotos e combine o estilo com 1 ou 2 referências antes de editar. Slideshow simples é lido como genérico: para acabamento use editor com modelos e músicas licenciadas; `scripts/video_recap.py` serve de rascunho rápido. Detalhes em `references/video-evento.md`.
 
 **Etapa 4, publicação (sempre com aprovação).**
-1. Pergunte uma vez qual ferramenta publica e registre. O Planner do Meta Business Suite é o agendador nativo do Instagram e do Facebook; vidIQ e outras também agendam. Se a pessoa disser que uma ferramenta é só para análise, não publique por ela.
+1. Use a ferramenta que a pessoa escolheu na apresentação; se não escolheu, mostre as opções com custo e registre a escolha. O Planner do Meta Business Suite é o agendador nativo do Instagram e do Facebook; vidIQ e outras também agendam. Se a pessoa disser que uma ferramenta é só para análise, não publique por ela.
 2. Mostre conteúdo, legenda e horário e peça confirmação. Respeite o intervalo que a ferramenta sugerir entre posts da mesma conta.
 3. **Rascunho com data não é agendamento.** Em várias ferramentas o post com data fica parado como rascunho até alguém mandar publicar. Depois de agendar, abra a lista da ferramenta e confira que o status ficou "agendado".
 4. Depois de cada horário, confira se saiu. Se falhou, diga o motivo que a ferramenta mostrar, proponha novo horário e avise.
@@ -94,7 +96,8 @@ Detalhes, níveis de confiança, contribuição e modo mantenedor em `references
 2. **Revisar** as hipóteses abertas que os números novos testaram: `python3 -I scripts/aprendizado.py revisar --base ... --id L0003 --resultado confirma|contradiz --evidencia "período, valores, fonte"`.
 3. **Registrar** no máximo 3 aprendizados novos que mudariam uma decisão, sempre com número: `python3 -I scripts/aprendizado.py registrar --base ... --tipo hipotese|fato --nicho ... --porte 0-100|100-1k|1k-10k|10k-100k|100k+ --formato ... --tema ... --afirmacao "..." --metrica ... --valor ... --comparacao ... --n ... --periodo AAAA-MM-DD/AAAA-MM-DD --fonte "..."`. Sem nome de perfil, @, link ou dado de cliente na afirmação.
 4. **Contar** à pessoa em uma linha o que entrou, foi confirmado ou descartado.
-5. **Aplicar**: os ajustes da semana seguinte testam as hipóteses abertas.
+5. **Aplicar**: inclua também aprendizados de caminho e ferramenta, para recomendar melhor na próxima apresentação.
+   Os ajustes os ajustes da semana seguinte testam as hipóteses abertas.
 6. **Compartilhar (opcional, toda vez com consentimento):** uma vez por semana, se houver aprendizado novo, ofereça gerar o pacote anônimo (`exportar ... --consentimento sim`), mostre o arquivo e envie pelo canal de `config/central.json`. Sem repositório configurado, a pessoa guarda o pacote. Nunca envie sozinho.
 
 Nunca diga que aprendeu algo se não gravou. A skill não se reescreve sozinha: ela melhora quando a base central é consolidada e uma versão nova é instalada.

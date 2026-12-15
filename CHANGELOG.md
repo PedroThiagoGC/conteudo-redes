@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.6.0 (15/12/2026)
+- Sem dependência de ferramenta: no início a skill explica o que faz, mostra a árvore de caminhos e a tabela de ferramentas com o que cada uma faz e o custo confirmado no dia (sempre com opção grátis), apresenta o plano e só segue com o aceite (`references/caminhos-e-ferramentas.md`).
+- Aprendizado também sobre caminhos e ferramentas, para a base central recomendar melhor por nicho e porte.
+
 ## 0.5.0 (15/12/2026)
 - Vídeo curto de evento: `references/video-evento.md` e `scripts/video_recap.py` (rascunho vertical 1080x1920 com zoom suave, legendas e trilha), com modelo em `modelos/video_recap.exemplo.json`. Regra nova: confirmar quem é quem nas fotos e combinar o estilo com referências antes de editar.
 - Publicação pelo vidIQ passo a passo, com rodadas de 5 envios de imagem (`references/publicacao-vidiq.md`).
