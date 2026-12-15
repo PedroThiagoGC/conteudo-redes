@@ -1,0 +1,6 @@
+{
+  "fuso": "America/Sao_Paulo",
+  "inicio": "",
+  "horarios": ["13:00", "20:30"],
+  "rampa": [2, 2, 2, 3, 3]
+}

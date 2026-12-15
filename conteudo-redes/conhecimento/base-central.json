@@ -1,0 +1,274 @@
+{
+  "versao": "1",
+  "atualizado": "2026-12-15",
+  "contribuintes": [
+    "PRINCIPAL"
+  ],
+  "aprendizados": [
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "geral",
+      "tema": "publicacao",
+      "afirmacao": "No vidIQ, rascunho com data marcada não publica sozinho: é preciso mandar publicar para o status virar agendado",
+      "metrica": null,
+      "fonte": "vidIQ, lista de publicações",
+      "id": "C0001",
+      "chave": "6feb0faecb00",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 7,
+          "periodo": "2026-12-10/2026-12-16",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
+    },
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "geral",
+      "tema": "publicacao",
+      "afirmacao": "Depois de agendar, confira na lista da ferramenta se o status ficou agendado, e não rascunho; confira de novo depois do horário",
+      "metrica": null,
+      "fonte": "vidIQ, lista de publicações",
+      "id": "C0002",
+      "chave": "016de7a2cced",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 7,
+          "periodo": "2026-12-10/2026-12-16",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
+    },
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "geral",
+      "tema": "ferramenta",
+      "afirmacao": "O vidIQ avisa quando dois posts agendados ficam próximos demais na mesma conta e sugere um horário cerca de 1 hora depois",
+      "metrica": null,
+      "fonte": "vidIQ, aviso de espaçamento",
+      "id": "C0003",
+      "chave": "2c6279cfa706",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 2,
+          "periodo": "2026-12-15/2026-12-15",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
+    },
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "geral",
+      "tema": "funil",
+      "afirmacao": "Automação de comentário para mensagem e de palavra-chave no Meta Business Suite só aparece com uma página do Facebook ligada ao Instagram",
+      "metrica": null,
+      "fonte": "Meta Business Suite, Automações",
+      "id": "C0004",
+      "chave": "d8be0ef6697d",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 1,
+          "periodo": "2026-11-23/2026-11-24",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
+    },
+    {
+      "tipo": "hipotese",
+      "nicho": "educacao-financas",
+      "porte": "0-100",
+      "formato": "reel",
+      "tema": "formato",
+      "afirmacao": "Em perfil novo, um Reel curto alcança dezenas de vezes mais contas que um carrossel",
+      "metrica": "alcance",
+      "fonte": "Meta Business Suite, Insights de conteúdo",
+      "id": "C0005",
+      "chave": "889edc33a276",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "educacao-financas"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": 112.0,
+          "comparacao": 4.4,
+          "n": 1,
+          "periodo": "2026-11-30/2026-12-07",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "hipotese"
+    },
+    {
+      "tipo": "hipotese",
+      "nicho": "educacao-financas",
+      "porte": "0-100",
+      "formato": "carrossel",
+      "tema": "metrica",
+      "afirmacao": "Carrossel educativo em perfil com menos de 50 seguidores fica entre 3 e 6 contas de alcance e quase sem comentários nas primeiras semanas",
+      "metrica": "alcance",
+      "fonte": "Meta Business Suite, Insights de conteúdo",
+      "id": "C0006",
+      "chave": "beda247e8438",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "educacao-financas"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": 4.4,
+          "comparacao": null,
+          "n": 8,
+          "periodo": "2026-12-01/2026-12-07",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "hipotese"
+    },
+    {
+      "tipo": "hipotese",
+      "nicho": "educacao-financas",
+      "porte": "0-100",
+      "formato": "geral",
+      "tema": "frequencia",
+      "afirmacao": "Uma semana sem publicar em perfil pequeno vem acompanhada de perda de seguidores",
+      "metrica": "seguidores",
+      "fonte": "Perfil do Instagram",
+      "id": "C0007",
+      "chave": "e1e3dd253477",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "educacao-financas"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": 35.0,
+          "comparacao": 37.0,
+          "n": 1,
+          "periodo": "2026-12-08/2026-12-14",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "hipotese"
+    },
+    {
+      "tipo": "hipotese",
+      "nicho": "educacao-financas",
+      "porte": "0-100",
+      "formato": "carrossel",
+      "tema": "horario",
+      "afirmacao": "Carrossel publicado às 07:30 teve alcance um pouco maior que os publicados às 20:30",
+      "metrica": "alcance",
+      "fonte": "Meta Business Suite, Insights de conteúdo",
+      "id": "C0008",
+      "chave": "70dc106ceef2",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "educacao-financas"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": 6.0,
+          "comparacao": 4.1,
+          "n": 1,
+          "periodo": "2026-12-01/2026-12-07",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "hipotese"
+    }
+  ],
+  "historico": [
+    {
+      "data": "2026-12-15",
+      "versao": "1",
+      "pacotes": 1,
+      "novos": 8,
+      "reforcos": 0
+    }
+  ]
+}

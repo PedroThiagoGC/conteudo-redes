@@ -1,0 +1,9 @@
+{
+  "titulo": "Título do material",
+  "subtitulo": "Para quem é e o que entrega",
+  "secoes": [
+    {"titulo": "Como usar", "texto": "Explique em poucas linhas."},
+    {"titulo": "Passos", "itens": ["Passo um", "Passo dois", "Passo três"]}
+  ],
+  "links": [{"nome": "Site oficial", "url": "https://example.com"}]
+}

@@ -1,0 +1,14 @@
+{
+  "arquivo_base": "SIGLA_AREA_Assunto_2026-01-01_v01",
+  "legenda": "Pergunta de gancho que faz a pessoa querer ler.\n\nO conteúdo em poucas linhas.\n\nComente a palavra que quiser receber o material.",
+  "creditos": "Imagens: própria / domínio público (cite a fonte).",
+  "hashtags": ["tema1", "tema2", "tema3"],
+  "slides": [
+    {"tipo": "capa", "titulo": "Gancho que promete algo", "subtitulo": "Deslize para ver"},
+    {"tipo": "texto", "titulo": "Primeira ideia", "corpo": "Uma ideia por slide, frases curtas."},
+    {"tipo": "lista", "titulo": "Três passos", "itens": ["Primeiro passo", "Segundo passo", "Terceiro passo"]},
+    {"tipo": "destaque", "numero": "30 dias", "titulo": "Um número que marca", "corpo": "Explique em uma frase."},
+    {"tipo": "citacao", "titulo": "Uma frase que vale guardar", "corpo": "Autor ou fonte"},
+    {"tipo": "cta", "titulo": "Gostou?", "corpo": "Salve para consultar depois e siga para o próximo."}
+  ]
+}

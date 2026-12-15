@@ -1,0 +1,10 @@
+{
+  "nome": "Nome do Perfil",
+  "handle": "@seuperfil",
+  "cores": { "fundo": "#101820", "texto": "#F5F5F5", "destaque": "#F2C14E", "secundaria": "#9AA5B1" },
+  "fonte_titulo": "",
+  "fonte_texto": "",
+  "imagem_fundo": "",
+  "escurecer_imagem": 0.55,
+  "mostrar_rodape": true
+}

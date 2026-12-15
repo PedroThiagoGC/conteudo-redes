@@ -1,0 +1,77 @@
+name: Aprendizado contínuo
+
+# Valida cada contribuição enviada por pull request e, quando ela entra na branch principal,
+# consolida na base central, sobe a versão da skill e publica um lançamento com o zip.
+
+on:
+  pull_request:
+    paths: ["contribuicoes/*.json"]
+  push:
+    branches: [main]
+    paths: ["contribuicoes/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validar:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar pacotes novos
+        run: |
+          set -e
+          arquivos=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- 'contribuicoes/*.json')
+          outros=$(git diff --name-only origin/${{ github.base_ref }}...HEAD | grep -v '^contribuicoes/[^/]*\.json$' || true)
+          if [ -n "$outros" ]; then
+            echo "Contribuições só podem adicionar arquivos .json em contribuicoes/. Arquivos fora disso:"; echo "$outros"; exit 1
+          fi
+          for f in $arquivos; do
+            echo "Validando $f"
+            python3 -I conteudo-redes/scripts/aprendizado.py validar --arquivo "$f"
+          done
+
+  consolidar:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consolidar contribuições
+        id: consolidar
+        run: |
+          set -e
+          shopt -s nullglob
+          pacotes=(contribuicoes/*.json)
+          if [ ${#pacotes[@]} -eq 0 ]; then echo "Nada para consolidar."; echo "novo=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          for f in "${pacotes[@]}"; do python3 -I conteudo-redes/scripts/aprendizado.py validar --arquivo "$f"; done
+          python3 -I conteudo-redes/scripts/aprendizado.py consolidar \
+            --central conteudo-redes/conhecimento/base-central.json --entradas "${pacotes[@]}" | tee resumo.txt
+          mkdir -p contribuicoes/processadas
+          for f in "${pacotes[@]}"; do git mv "$f" contribuicoes/processadas/; done
+          python3 -I ferramentas/subir_versao.py "$(head -1 resumo.txt)"
+          echo "novo=1" >> "$GITHUB_OUTPUT"
+          echo "versao=$(cat conteudo-redes/VERSAO)" >> "$GITHUB_OUTPUT"
+      - name: Gravar e lançar
+        if: steps.consolidar.outputs.novo == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git config user.name "aprendizado-bot"
+          git config user.email "aprendizado-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Base central: consolida contribuições (v${{ steps.consolidar.outputs.versao }})"
+          git push
+          python3 -I ferramentas/empacotar.py dist
+          gh release create "v${{ steps.consolidar.outputs.versao }}" dist/conteudo-redes.skill dist/*.zip \
+            --title "conteudo-redes v${{ steps.consolidar.outputs.versao }}" --notes-file resumo.txt
