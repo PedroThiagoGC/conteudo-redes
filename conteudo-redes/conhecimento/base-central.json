@@ -1,5 +1,5 @@
 {
-  "versao": "1",
+  "versao": "3",
   "atualizado": "2026-12-15",
   "contribuintes": [
     "PRINCIPAL"
@@ -260,6 +260,102 @@
       ],
       "criado": "2026-12-15",
       "nivel": "hipotese"
+    },
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "carrossel",
+      "tema": "ferramenta",
+      "afirmacao": "No vidIQ o envio de imagens aceita no máximo 5 links abertos ao mesmo tempo; trabalhe em rodadas de 5",
+      "metrica": null,
+      "fonte": "vidIQ, envio de imagens",
+      "id": "C0009",
+      "chave": "2db4fc3f5648",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 55,
+          "periodo": "2026-12-09/2026-12-09",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
+    },
+    {
+      "tipo": "hipotese",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "carrossel",
+      "tema": "gancho",
+      "afirmacao": "Post de referência com muitos comentários de uma palavra só (ex.: um ano) indica chamada para comentar; a mecânica pode ser copiada para puxar comentários",
+      "metrica": "comentarios",
+      "fonte": "Instagram, post público de referência",
+      "id": "C0010",
+      "chave": "bdbab1e36ee4",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": 239.0,
+          "comparacao": null,
+          "n": 1,
+          "periodo": "2026-12-08/2026-12-09",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "hipotese"
+    },
+    {
+      "tipo": "fato",
+      "nicho": "geral",
+      "porte": "0-100",
+      "formato": "reel",
+      "tema": "visual",
+      "afirmacao": "Vídeo de evento feito como slideshow simples, com texto em caixa e música sintética, foi rejeitado como genérico; comece por uma referência e por um modelo de editor",
+      "metrica": null,
+      "fonte": "retorno da pessoa na revisão",
+      "id": "C0011",
+      "chave": "1c49e33f08af",
+      "perfis": [
+        "PRINCIPAL"
+      ],
+      "nichos": [
+        "geral"
+      ],
+      "confirmacoes": 0,
+      "contradicoes": 0,
+      "evidencias": [
+        {
+          "perfil": "PRINCIPAL",
+          "valor": null,
+          "comparacao": null,
+          "n": 1,
+          "periodo": "2026-12-07/2026-12-07",
+          "porte": "0-100"
+        }
+      ],
+      "criado": "2026-12-15",
+      "nivel": "padrao"
     }
   ],
   "historico": [
@@ -268,6 +364,20 @@
       "versao": "1",
       "pacotes": 1,
       "novos": 8,
+      "reforcos": 0
+    },
+    {
+      "data": "2026-12-15",
+      "versao": "2",
+      "pacotes": 1,
+      "novos": 2,
+      "reforcos": 0
+    },
+    {
+      "data": "2026-12-15",
+      "versao": "3",
+      "pacotes": 1,
+      "novos": 1,
       "reforcos": 0
     }
   ]

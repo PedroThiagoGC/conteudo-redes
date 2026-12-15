@@ -1,0 +1,12 @@
+{
+  "bpm": 120,
+  "musica": null,
+  "rodape": null,
+  "trechos": [
+    {"tipo": "cartao", "cor": "#C81428", "linhas": ["NOSSO DOMINGO", "FOI ASSIM"], "sub": "Nome do evento 2026", "batidas": 3},
+    {"arquivo": "fotos/01.jpg", "texto": "Bora se mexer!", "batidas": 3},
+    {"arquivo": "fotos/02.jpg", "batidas": 2},
+    {"arquivo": "fotos/03.jpg", "texto": "Galera toda junta", "batidas": 2},
+    {"tipo": "cartao", "cor": "#C81428", "linhas": ["ATÉ A", "PRÓXIMA"], "batidas": 4}
+  ]
+}

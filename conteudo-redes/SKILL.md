@@ -1,6 +1,6 @@
 ---
 name: conteudo-redes
-description: "Monta, roda, analisa e melhora uma operação de conteúdo em redes sociais (Instagram, TikTok, YouTube) com a identidade visual da própria pessoa, mesmo leiga: ambiente, referências, carrosséis em lote, legendas, fila de publicação, conferência do que saiu, análise semanal e aprendizado contínuo que cresce a cada semana e pode ser compartilhado de forma anônima numa base central. Use sempre que alguém quiser criar, organizar, escalar ou analisar um perfil de conteúdo, gerar posts ou carrosséis, agendar publicações, entender por que um post não saiu, pedir relatório ou comparação de semanas, perguntar o que funciona no nicho dela, ou contribuir com a base de aprendizados."
+description: "Monta, roda, analisa e melhora uma operação de conteúdo em redes sociais (Instagram, TikTok, YouTube) com a identidade visual da própria pessoa, mesmo leiga: ambiente, referências, carrosséis em lote, vídeo curto de evento, legendas, fila de publicação, conferência do que saiu, análise semanal e aprendizado contínuo que cresce a cada semana e pode ser compartilhado de forma anônima numa base central. Use sempre que alguém quiser criar, organizar, escalar ou analisar um perfil de conteúdo, gerar posts, carrosséis ou um vídeo que marque um evento, agendar publicações, entender por que um post não saiu, pedir relatório ou comparação de semanas, perguntar o que funciona no nicho dela, ou contribuir com a base de aprendizados."
 ---
 
 # Conteúdo em redes: operar, analisar e aprender
@@ -14,8 +14,9 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 | A pessoa pede | Vá para |
 |---|---|
 | Começar do zero, montar o perfil, identidade visual | Início rápido e Etapas 0 a 2 |
-| Gerar posts, carrosséis, legendas, PDF de brinde | Etapa 3 |
-| Agendar, publicar, "por que não saiu" | Etapa 4 |
+| Gerar posts, carrosséis, legendas, PDF de brinde | Etapa 3 (e `references/pauta.md`, `references/arte-dominio-publico.md`) |
+| Vídeo curto de evento com fotos e vídeos da pessoa | Etapa 3b e `references/video-evento.md` |
+| Agendar, publicar, "por que não saiu" | Etapa 4 (e `references/publicacao-vidiq.md`) |
 | Análise, relatório, comparação de semanas | Análise (e `references/analise.md`) |
 | "O que já aprendemos", "o que funciona no meu nicho" | Aprendizado, comando `consultar` |
 | Contribuir com a base, consolidar contribuições, versão nova | `references/aprendizado.md` |
@@ -59,7 +60,10 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 4. Rode `python3 -I scripts/pipeline.py projeto`: gera carrosséis 1080x1350, prévias, legendas, `saida/fila.csv` e `RELATORIO.md` com avisos.
 5. Revise antes de mostrar: número sem fonte, promessa de resultado em finanças, saúde ou direito, dado pessoal, imagem sem crédito, conflito com aprendizado consolidado. Mostre prévias e avisos, corrija e gere de novo.
 6. PDF de brinde: `python3 -I scripts/pdf_tema.py tema.json conteudo.json saida.pdf` (modelo em `modelos/pdf.exemplo.json`). Confira links e abra o arquivo.
-7. Imagens geradas no computador da própria pessoa: `references/imagens-locais.md`. Acabamento mais elaborado: adapte `scripts/lib_carrossel.py` ao estilo dela.
+7. Antes de mostrar, confira que nenhuma arte se repete no mesmo carrossel e que nomes parecidos foram confirmados (`references/pauta.md`).
+8. Imagens geradas no computador da própria pessoa: `references/imagens-locais.md`. Acabamento mais elaborado: adapte `scripts/lib_carrossel.py` ao estilo dela.
+
+**Etapa 3b, vídeo curto de evento.** Junte o material, confirme quem é quem nas fotos e combine o estilo com 1 ou 2 referências antes de editar. Slideshow simples é lido como genérico: para acabamento use editor com modelos e músicas licenciadas; `scripts/video_recap.py` serve de rascunho rápido. Detalhes em `references/video-evento.md`.
 
 **Etapa 4, publicação (sempre com aprovação).**
 1. Pergunte uma vez qual ferramenta publica e registre. O Planner do Meta Business Suite é o agendador nativo do Instagram e do Facebook; vidIQ e outras também agendam. Se a pessoa disser que uma ferramenta é só para análise, não publique por ela.

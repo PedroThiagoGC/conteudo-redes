@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 0.5.0 (15/12/2026)
+- Vídeo curto de evento: `references/video-evento.md` e `scripts/video_recap.py` (rascunho vertical 1080x1920 com zoom suave, legendas e trilha), com modelo em `modelos/video_recap.exemplo.json`. Regra nova: confirmar quem é quem nas fotos e combinar o estilo com referências antes de editar.
+- Publicação pelo vidIQ passo a passo, com rodadas de 5 envios de imagem (`references/publicacao-vidiq.md`).
+- Arte de domínio público e verificação de artes repetidas (`references/arte-dominio-publico.md`).
+- Pauta: confirmar nomes parecidos, copiar a mecânica de comentário de posts de referência, ano certo nos ganchos (`references/pauta.md`).
+- Base central v3 com 3 aprendizados novos.
+- `config/central.json` preenchido com o repositório para receber contribuições.
+
 ## 0.4.0 (15/12/2026)
 - Tudo numa skill só (`conteudo-redes`): operar, analisar e aprender no mesmo SKILL.md, com detalhes em `references/`.
 - Aprendizado contínuo: registrar, revisar, consultar, exportar contribuição anônima com consentimento e consolidar na base central com níveis de confiança (`scripts/aprendizado.py`).

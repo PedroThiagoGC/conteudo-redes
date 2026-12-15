@@ -1,7 +1,7 @@
 {
-  "mantenedor": "",
+  "mantenedor": "Mantenedor do repositório conteudo-redes",
   "canal_envio": "repositorio",
-  "repositorio": "",
+  "repositorio": "https://github.com/PedroThiagoGC/conteudo-redes",
   "pasta_contribuicoes": "contribuicoes/",
-  "observacao": "Quem mantém a base central preenche 'mantenedor' e 'repositorio' (endereço do repositório no GitHub). Vazio: a pessoa guarda o pacote e envia quando houver um repositório. Nunca envie sem o consentimento da pessoa naquela vez."
+  "observacao": "Contribuições entram por pull request em contribuicoes/. Nunca envie sem o consentimento da pessoa naquela vez."
 }
