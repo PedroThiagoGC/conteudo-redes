@@ -16,6 +16,7 @@ Documentário narrado, 1920x1080, 24 quadros por segundo, sem banco de imagens p
 
 ## 3. Voz (papel: narrador)
 - Teste o mesmo trecho em 2 ou 3 vozes, sempre em português, e use **a mesma voz em toda a série**.
+- **Sotaque:** voz sintética de origem estrangeira pode trocar o português do Brasil pelo de Portugal no meio da narração. Grave todos os blocos com a mesma frase de aquecimento bem brasileira antes do texto, corte essa frase depois e meça cada bloco com `historia_sotaque.py`. Abaixo de 35, grave de novo. Nunca misture tomadas de receitas diferentes no mesmo vídeo.
 - Um arquivo por bloco (`voz/1.wav`, 48 kHz mono). Rode `historia_tempos.py voz` para ter o tempo de cada palavra.
 
 ## 4. Imagens (papel: iconógrafo)

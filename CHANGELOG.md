@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.7.1 (23/12/2026)
+- Narração: frase de aquecimento e medição de sotaque (`historia_sotaque.py`) para a voz não escorregar para o português de Portugal.
+
 ## 0.7.0 (23/12/2026)
 - Vídeo longo de história para o YouTube feito inteiro pela skill: `references/video-historia.md`, modelo de cenas e cinco scripts (vídeo, tempos da voz, trilha original, legenda exata e capa). Só a voz pode vir de fora.
 - Gravuras de domínio público com câmera em perspectiva e névoa, mapas animados e cinco transições (queima, tinta, passagem, luz e mergulho).
