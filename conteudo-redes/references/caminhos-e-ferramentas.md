@@ -18,7 +18,9 @@ Objetivo da pessoa
 │   ├── Vídeo curto (Reels, TikTok, Shorts)
 │   │   ├── Gravado pela pessoa ── Edição: CapCut | editor do próprio app | Adobe Express | rascunho da skill
 │   │   └── Feito com IA ───────── Geradores de vídeo e voz (pagos por crédito)
-│   └── Vídeo longo (YouTube) ─── Edição: editor da pessoa; a skill faz roteiro, título e cortes
+│   └── Vídeo longo (YouTube)
+│       ├── Gravado pela pessoa ── Edição: editor da pessoa; a skill faz roteiro, título e cortes
+│       └── História narrada ───── Vídeo completo pela skill (grátis) | voz da própria pessoa (grátis) ou sintética (paga por crédito)
 ├── Imagens
 │   ├── Fotos próprias (grátis)
 │   ├── Domínio público (grátis, com crédito)

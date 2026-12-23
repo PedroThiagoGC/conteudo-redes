@@ -1,6 +1,6 @@
 ---
 name: conteudo-redes
-description: "Monta, roda, analisa e melhora uma operação de conteúdo em redes sociais (Instagram, TikTok, YouTube) com a identidade visual da própria pessoa, mesmo leiga: ambiente, referências, carrosséis em lote, vídeo curto de evento, legendas, fila de publicação, conferência do que saiu, análise semanal e aprendizado contínuo que cresce a cada semana e pode ser compartilhado de forma anônima numa base central. Use sempre que alguém quiser criar, organizar, escalar ou analisar um perfil de conteúdo, gerar posts, carrosséis ou um vídeo que marque um evento, agendar publicações, entender por que um post não saiu, pedir relatório ou comparação de semanas, perguntar o que funciona no nicho dela, ou contribuir com a base de aprendizados."
+description: "Monta, roda, analisa e melhora uma operação de conteúdo em redes sociais (Instagram, TikTok, YouTube) com a identidade visual da própria pessoa, mesmo leiga: ambiente, referências, carrosséis em lote, vídeo curto de evento, vídeo longo de história narrado para o YouTube, legendas, fila de publicação, conferência do que saiu, análise semanal e aprendizado contínuo que cresce a cada semana e pode ser compartilhado de forma anônima numa base central. Use sempre que alguém quiser criar, organizar, escalar ou analisar um perfil de conteúdo, gerar posts, carrosséis ou um vídeo que marque um evento, agendar publicações, entender por que um post não saiu, pedir relatório ou comparação de semanas, perguntar o que funciona no nicho dela, ou contribuir com a base de aprendizados."
 ---
 
 # Conteúdo em redes: operar, analisar e aprender
@@ -17,6 +17,7 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 | Montar o perfil, identidade visual | Etapas 0 a 2 |
 | Gerar posts, carrosséis, legendas, PDF de brinde | Etapa 3 (e `references/pauta.md`, `references/arte-dominio-publico.md`) |
 | Vídeo curto de evento com fotos e vídeos da pessoa | Etapa 3b e `references/video-evento.md` |
+| Vídeo longo de história, documentário narrado sem aparecer | Etapa 3c e `references/video-historia.md` |
 | Agendar, publicar, "por que não saiu" | Etapa 4 (e `references/publicacao-vidiq.md`) |
 | Análise, relatório, comparação de semanas | Análise (e `references/analise.md`) |
 | "O que já aprendemos", "o que funciona no meu nicho" | Aprendizado, comando `consultar` |
@@ -67,6 +68,8 @@ A skill tem três partes que se alimentam: **operar** (produzir e publicar), **a
 
 **Etapa 3b, vídeo curto de evento.** Junte o material, confirme quem é quem nas fotos e combine o estilo com 1 ou 2 referências antes de editar. Slideshow simples é lido como genérico: para acabamento use editor com modelos e músicas licenciadas; `scripts/video_recap.py` serve de rascunho rápido. Detalhes em `references/video-evento.md`.
 
+**Etapa 3c, vídeo longo de história (YouTube).** Documentário narrado de 4 a 10 minutos, sem rosto, com gravuras de domínio público animadas, mapas, números, transições e trilha própria, tudo feito pelos scripts `video_historia.py`, `historia_tempos.py`, `historia_trilha.py`, `historia_legenda.py` e `historia_capa.py`. Só a voz pode vir de fora (gravada pela pessoa ou sintética). Siga `references/video-historia.md` na ordem: pauta, checagem de fatos, roteiro, voz, imagens, cenas, revisão tela por tela, publicação aprovada.
+
 **Etapa 4, publicação (sempre com aprovação).**
 1. Use a ferramenta que a pessoa escolheu na apresentação; se não escolheu, mostre as opções com custo e registre a escolha. O Planner do Meta Business Suite é o agendador nativo do Instagram e do Facebook; vidIQ e outras também agendam. Se a pessoa disser que uma ferramenta é só para análise, não publique por ela.
 2. Mostre conteúdo, legenda e horário e peça confirmação. Respeite o intervalo que a ferramenta sugerir entre posts da mesma conta.
@@ -97,7 +100,7 @@ Detalhes, níveis de confiança, contribuição e modo mantenedor em `references
 3. **Registrar** no máximo 3 aprendizados novos que mudariam uma decisão, sempre com número: `python3 -I scripts/aprendizado.py registrar --base ... --tipo hipotese|fato --nicho ... --porte 0-100|100-1k|1k-10k|10k-100k|100k+ --formato ... --tema ... --afirmacao "..." --metrica ... --valor ... --comparacao ... --n ... --periodo AAAA-MM-DD/AAAA-MM-DD --fonte "..."`. Sem nome de perfil, @, link ou dado de cliente na afirmação.
 4. **Contar** à pessoa em uma linha o que entrou, foi confirmado ou descartado.
 5. **Aplicar**: inclua também aprendizados de caminho e ferramenta, para recomendar melhor na próxima apresentação.
-   Os ajustes os ajustes da semana seguinte testam as hipóteses abertas.
+   Os ajustes da semana seguinte testam as hipóteses abertas.
 6. **Compartilhar (opcional, toda vez com consentimento):** uma vez por semana, se houver aprendizado novo, ofereça gerar o pacote anônimo (`exportar ... --consentimento sim`), mostre o arquivo e envie pelo canal de `config/central.json`. Sem repositório configurado, a pessoa guarda o pacote. Nunca envie sozinho.
 
 Nunca diga que aprendeu algo se não gravou. A skill não se reescreve sozinha: ela melhora quando a base central é consolidada e uma versão nova é instalada.

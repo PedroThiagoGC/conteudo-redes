@@ -1,0 +1,62 @@
+# Vídeo longo de história para o YouTube
+
+Documentário narrado, 1920x1080, 24 quadros por segundo, sem banco de imagens pago. Trabalhe por papéis, um de cada vez; quem revisa não é quem fez.
+
+## 1. Pauta (papel: pesquisador)
+- Peça 1 vídeo de referência e descreva a **estrutura** dele (gancho, capítulos, ritmo, final). Nunca copie texto, imagens ou narração.
+- Escolha um mistério com pergunta clara, 3 ou mais lugares ou personagens visuais e uma prova concreta. Ligue ao tema do canal.
+- Cada fato em pelo menos uma fonte aberta (museu, universidade, livro antigo, enciclopédia para conferir data). Anote a fonte ao lado do fato. Texto religioso entra como "segundo a Bíblia" ou equivalente. Dúvida se fala em voz alta: "prova definitiva, ninguém tem".
+
+## 2. Roteiro (papel: roteirista)
+- 550 a 700 palavras rendem de 4 a 5 minutos. Blocos numerados de 25 a 40 segundos.
+- Bloco 1: promessa, nome do mistério, quem errou, e a prova real. Depois título de 4 a 5 segundos.
+- Cada bloco termina abrindo a próxima pergunta. Penúltimo bloco: a virada que quase ninguém conta. Último: pergunta que se responde em uma palavra e convite para inscrição.
+- Frases curtas, números por extenso, nomes difíceis só quando necessários.
+- Mostre o roteiro com as fontes. Só gere a voz depois do aceite.
+
+## 3. Voz (papel: narrador)
+- Teste o mesmo trecho em 2 ou 3 vozes, sempre em português, e use **a mesma voz em toda a série**.
+- Um arquivo por bloco (`voz/1.wav`, 48 kHz mono). Rode `historia_tempos.py voz` para ter o tempo de cada palavra.
+
+## 4. Imagens (papel: iconógrafo)
+- Fontes: Project Gutenberg (livros ilustrados antigos), Cleveland Museum of Art, Art Institute of Chicago, bibliotecas nacionais. Confira a licença de cada item e leia a legenda original: imagem de outro assunto não pode ser apresentada como se fosse o fato.
+- Prefira 1400 pontos ou mais para tela cheia; as pequenas vão em cartão. Não repita imagem no mesmo vídeo.
+- Reconstituição recebe etiqueta "ilustração".
+- Mapa: `npm pack world-atlas` traz `land-50m.json` (Natural Earth, domínio público).
+
+## 5. Cenas (papel: diretor)
+Modelo em `modelos/video_historia.exemplo.json`. Cada cena tem `ini`, `fim`, `tipo` e `tr` (transição de entrada).
+
+| Tipo | Para que serve |
+|---|---|
+| `cheia` | gravura em tela cheia, com câmera em perspectiva e névoa |
+| `cartao`, `trio` | gravura pequena em papel, com nome; três itens lado a lado |
+| `mapa` | rota, pinos, X de erro e áreas acesas |
+| `numero`, `titulo`, `frase`, `lista` | texto dourado, contagem, citação |
+| `caco` | cerâmica com inscrição (marque como ilustração) |
+| `fontes` | créditos finais |
+
+| Transição | Quando usar |
+|---|---|
+| `queima` | abre capítulo |
+| `tinta` | entra em mapa ou frase |
+| `passa`, `passa_e` | entra e sai de cartão |
+| `luz` | entra em título ou número |
+| `mergulho` | entre gravuras |
+
+- Troque de cena a cada 3 a 6 segundos e comece 0,2 a 0,35 segundo antes da palavra que ela ilustra.
+- Texto na tela aparece junto com a palavra falada, nunca antes.
+
+## 6. Som
+`historia_trilha.py roteiro.json voz trilha.wav` compõe trilha original, efeitos das transições e mar (`"som": "mar"`), abaixa a música sob a voz e normaliza perto de -14 LUFS com pico em -2 dB.
+
+## 7. Revisão tela por tela (papel: revisor)
+1. `video_historia.py roteiro.json prova.jpg --quadros ...` com 2 instantes por cena e 3 por tipo de transição, antes de renderizar.
+2. Procure: cabeça cortada, tela vazia por mais de 1 segundo, etiqueta ilegível, nome saindo da borda, imagem repetida, texto adiantado.
+3. Renderize em duas partes (`--parte 0/2` e `1/2`) e junte com ffmpeg sem recodificar.
+4. Transcreva o arquivo final: a voz precisa ser entendida por cima da trilha. Confira volume, duração e quadros pretos.
+
+## 8. Publicação (sempre com aprovação do vídeo pronto)
+- Capa com até 3 palavras grandes (`historia_capa.py`), título com até 70 caracteres, descrição com capítulos (o primeiro em 0:00, cada um com 10 segundos ou mais), fontes e créditos, legenda `.srt` com o texto exato (`historia_legenda.py`).
+- Diga na descrição que a narração é sintética, quando for. Pergunte à pessoa a visibilidade e a resposta sobre conteúdo sintético realista.
+- Depois de 7 dias: taxa de cliques da capa, retenção em 30 segundos e o ponto de maior queda viram hipóteses para o próximo vídeo.

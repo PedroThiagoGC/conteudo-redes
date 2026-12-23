@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.7.0 (23/12/2026)
+- Vídeo longo de história para o YouTube feito inteiro pela skill: `references/video-historia.md`, modelo de cenas e cinco scripts (vídeo, tempos da voz, trilha original, legenda exata e capa). Só a voz pode vir de fora.
+- Gravuras de domínio público com câmera em perspectiva e névoa, mapas animados e cinco transições (queima, tinta, passagem, luz e mergulho).
+- Papéis de trabalho separados (pesquisador, roteirista, narrador, iconógrafo, diretor e revisor) e revisão tela por tela antes de mostrar.
+
 ## 0.6.0 (15/12/2026)
 - Sem dependência de ferramenta: no início a skill explica o que faz, mostra a árvore de caminhos e a tabela de ferramentas com o que cada uma faz e o custo confirmado no dia (sempre com opção grátis), apresenta o plano e só segue com o aceite (`references/caminhos-e-ferramentas.md`).
 - Aprendizado também sobre caminhos e ferramentas, para a base central recomendar melhor por nicho e porte.

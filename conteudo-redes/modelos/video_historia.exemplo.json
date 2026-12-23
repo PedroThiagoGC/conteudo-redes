@@ -1,0 +1,130 @@
+{
+ "mapa_base": "mapa/land-50m.json",
+ "total": 22,
+ "voz": {
+  "1": 0.7
+ },
+ "tambores": [
+  {
+   "de": 0.7,
+   "ate": 20
+  }
+ ],
+ "cenas": [
+  {
+   "ini": 0,
+   "fim": 4,
+   "tipo": "cheia",
+   "img": "imagens/porto.jpg",
+   "cor": 0.35,
+   "de": [
+    0.6,
+    0.5,
+    0.95
+   ],
+   "para": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "etq": "Lugar · data",
+   "cap": "PARTE 1|Título do capítulo",
+   "som": "mar"
+  },
+  {
+   "ini": 4,
+   "fim": 7.5,
+   "tipo": "numero",
+   "tr": "luz",
+   "v0": 0,
+   "v": 420,
+   "conta": 1.4,
+   "sub": "unidade do número",
+   "ref": "FONTE DO NÚMERO",
+   "ouro": 400
+  },
+  {
+   "ini": 7.5,
+   "fim": 12.5,
+   "tipo": "mapa",
+   "tr": "tinta",
+   "de": [
+    -30,
+    20,
+    110
+   ],
+   "para": [
+    -60,
+    18,
+    50
+   ],
+   "viagem": 4,
+   "rotas": [
+    {
+     "t": 0.4,
+     "dur": 3.4,
+     "pts": [
+      [
+       -7,
+       37
+      ],
+      [
+       -20,
+       27
+      ],
+      [
+       -69,
+       20
+      ]
+     ]
+    }
+   ],
+   "pinos": [
+    {
+     "p": [
+      -70.7,
+      19
+     ],
+     "n": "Destino",
+     "t": 3
+    }
+   ],
+   "etq": "Rota"
+  },
+  {
+   "ini": 12.5,
+   "fim": 16,
+   "tipo": "cartao",
+   "tr": "passa",
+   "img": "imagens/retrato.jpg",
+   "txt": [
+    "Nome",
+    "QUEM FOI"
+   ],
+   "mw": 700
+  },
+  {
+   "ini": 16,
+   "fim": 19,
+   "tipo": "frase",
+   "tr": "tinta",
+   "linhas": [
+    "Uma frase curta",
+    "que vale guardar."
+   ],
+   "ref": "Fonte"
+  },
+  {
+   "ini": 19,
+   "fim": 22,
+   "tipo": "fontes",
+   "tr": "queima",
+   "tit": "Fontes e imagens",
+   "linhas": [
+    "Livro, museu ou artigo consultado",
+    "Gravuras: autor e acervo, domínio público",
+    "Narração com voz sintética"
+   ]
+  }
+ ]
+}
