@@ -17,6 +17,7 @@ Documentário narrado, 1920x1080, 24 quadros por segundo, sem banco de imagens p
 ## 3. Voz (papel: narrador)
 - Teste o mesmo trecho em 2 ou 3 vozes, sempre em português, e use **a mesma voz em toda a série**.
 - **Sotaque:** voz sintética de origem estrangeira pode trocar o português do Brasil pelo de Portugal no meio da narração. Grave todos os blocos com a mesma frase de aquecimento bem brasileira antes do texto, corte essa frase depois e meça cada bloco com `historia_sotaque.py`. Abaixo de 35, grave de novo. Nunca misture tomadas de receitas diferentes no mesmo vídeo.
+- **O texto puxa o sotaque.** Construções como "repare", "estes também são" e "quer dizer" levam a voz para Portugal; "olha só", "a gente", "tem um aviso" trazem de volta para o Brasil. Se um bloco falhar duas vezes, reescreva a frase em vez de gravar de novo. Blocos de 10 a 20 segundos seguram melhor o sotaque que os longos.
 - Um arquivo por bloco (`voz/1.wav`, 48 kHz mono). Rode `historia_tempos.py voz` para ter o tempo de cada palavra.
 
 ## 4. Imagens (papel: iconógrafo)
@@ -34,6 +35,7 @@ Modelo em `modelos/video_historia.exemplo.json`. Cada cena tem `ini`, `fim`, `ti
 | `cartao`, `trio` | gravura pequena em papel, com nome; três itens lado a lado |
 | `mapa` | rota, pinos, X de erro e áreas acesas |
 | `numero`, `titulo`, `frase`, `lista` | texto dourado, contagem, citação |
+| `frase` com `tl`, `lista` com `ti` | tempo de entrada de cada linha, para acompanhar a fala |
 | `caco` | cerâmica com inscrição (marque como ilustração) |
 | `fontes` | créditos finais |
 

@@ -276,7 +276,7 @@ def cena(c,u,d,T):
             for i,it in enumerate(c['itens']):
                 e=ease((u-it['t'])/.5)
                 if e<=0: continue
-                K=cartao_img(it['img'],it.get('cor',0),tuple(it['rec']) if it.get('rec') else None,540,600); cx=W/2+(i-(n-1)/2)*600
+                K=cartao_img(it['img'],it.get('cor',0),tuple(it['rec']) if it.get('rec') else None,540,600); cx=W/2+(i-(n-1)/2)*(720 if n==2 else 600)
                 f=poe(f,K,cx,H/2-40+(1-e)*70,.9+.1*e+.02*u/d,(-1.8,1.1,-.8,1.6)[i%4],e); centro(f,sprite(it['n'],F_SER,50,CREME,600),H/2+320,e,1,cx)
     elif t=='mapa': f=brasas(mapa(c,u,d),T,.35,24)
     elif t in('numero','titulo','frase','lista','fontes'):
@@ -285,7 +285,7 @@ def cena(c,u,d,T):
         f=brasas(f,T,1.0)
         if t=='numero':
             e=ease(u/c.get('conta',1.3)); v=int(round(c['v0']+(c['v']-c['v0'])*e)); 
-            centro(f,sprite(c.get('pre','')+str(v),F_SER,300,OURO,700),H/2-270,ease(u/.4)); centro(f,sprite(c['sub'].upper(),F_TIT,50,CREME,600,10),H/2+110,ease((u-.4)/.5),ease((u-.4)/.9))
+            centro(f,sprite(c.get('pre','')+(f'{v:,}'.replace(',','.') if c.get('mil') else str(v)),F_SER,300,OURO,700),H/2-270,ease(u/.4)); centro(f,sprite(c['sub'].upper(),F_TIT,50,CREME,600,10),H/2+110,ease((u-.4)/.5),ease((u-.4)/.9))
             if c.get('ref'): centro(f,sprite(c['ref'],F_TIT,28,(196,158,108),500,4),H/2+210,ease((u-.9)/.5))
         elif t=='titulo':
             a=ease((u-c.get('t',.2))/.9); 
@@ -295,12 +295,13 @@ def cena(c,u,d,T):
             if c.get('sub'): centro(f,sprite(c['sub'].upper(),F_TIT,36,CREME,500,12),H/2+tam*.62+c.get('dy',0),ease((u-c.get('t',.2)-.8)/.7)*a)
         elif t=='frase':
             y=H/2-len(c['linhas'])*50-20
-            for i,l in enumerate(c['linhas']): centro(f,sprite(l,F_SER,76,CREME,500),y+i*108,ease((u-.2-i*.8)/.6),ease((u-.2-i*.8)/1.1))
-            if c.get('ref'): centro(f,sprite(c['ref'].upper(),F_TIT,32,OURO,600,6),y+len(c['linhas'])*108+40,ease((u-1.6)/.6))
+            TL=c.get('tl') or [.2+i*.8 for i in range(len(c['linhas']))]
+            for i,l in enumerate(c['linhas']): centro(f,sprite(l,F_SER,76,CREME,500),y+i*108,ease((u-TL[i])/.6),ease((u-TL[i])/1.1))
+            if c.get('ref'): centro(f,sprite(c['ref'].upper(),F_TIT,32,OURO,600,6),y+len(c['linhas'])*108+40,ease((u-max(1.0,TL[-1]+.5))/.6))
         elif t=='lista':
             centro(f,sprite(c['tit'].upper(),F_TIT,34,OURO,700,10),200,ease(u/.4)); cv2.line(f,(W//2-120,268),(W//2+120,268),OURO,2)
             for i,l in enumerate(c['itens']):
-                e=ease((u-.25-.22*i)/.45); col=i%2; cola(f,sprite(l,F_SER,66,CREME,600),(500,1090)[col]-(1-e)*40,350+(i//2)*150,e); cv2.circle(f,((452,1042)[col],350+(i//2)*150+46),int(8*e),OURO,-1,cv2.LINE_AA)
+                e=ease((u-(c['ti'][i] if c.get('ti') else .5+.35*i))/.45); um=len(c['itens'])<=3; col=0 if um else i%2; ln=i if um else i//2; X0=(700,0) if um else (430,1130); cola(f,sprite(l,F_SER,66,CREME,600),X0[col]-(1-e)*40,370+ln*150,e); cv2.circle(f,(X0[col]-48,370+ln*150+46),int(8*e),OURO,-1,cv2.LINE_AA)
         else:
             centro(f,sprite(c['tit'].upper(),F_TIT,30,OURO,700,10),150,ease(u/.4))
             for i,l in enumerate(c['linhas']): centro(f,sprite(l,F_TIT,29,CREME,400),240+i*58,ease((u-.2-.07*i)/.4))

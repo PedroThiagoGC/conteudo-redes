@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.7.2 (23/12/2026)
+- Vídeo de história: linhas de frases e listas entram no tempo da fala, números com milhar, comparação de dois cartões e câmera melhor em mapas.
+- Aprendizado de narração: o texto puxa o sotaque; blocos curtos e frases brasileiras.
+
 ## 0.7.1 (23/12/2026)
 - Narração: frase de aquecimento e medição de sotaque (`historia_sotaque.py`) para a voz não escorregar para o português de Portugal.
 
