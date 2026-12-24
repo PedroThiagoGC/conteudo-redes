@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.8.1 (24/12/2026)
+- Pausas dramáticas: tabela de durações com teto de 1 segundo e `historia_pausas.py`, que mede e estica os silêncios da narração sem gravar de novo.
+
 ## 0.8.0 (24/12/2026)
 - Vídeo de história: jeito de contar que junta mistério e ensino (objeto na abertura, promessa, pistas que voltam, frase isolada, virada por bloco, honestidade e fecho), com ritmo de 130 a 145 palavras por minuto e pausas marcadas.
 - Trilha original de mistério (`historia_trilha_misterio.py`), com tensão por bloco e volume medido em relação à voz.

@@ -30,7 +30,18 @@ Junta duas escolas: a do **enigma** (objeto concreto, promessa e virada no fim) 
 | Respiro | Uma ironia leve, no máximo duas por vídeo. |
 | Fecho | O que fica (1 a 3 lições), frase final que retoma o objeto da abertura, pergunta e gancho do próximo vídeo. |
 
-Tom por momento: abertura baixa e lenta; explicação firme e próxima; revelação mais lenta, com silêncio antes; lição calorosa. Ritmo geral de 130 a 145 palavras por minuto. Marque no roteiro `[pausa 0,8]` antes da revelação e `[pausa 1,2]` depois da frase isolada; grave a revelação em bloco próprio.
+Tom por momento: abertura baixa e lenta; explicação firme e próxima; revelação mais lenta, com silêncio antes; lição calorosa. Ritmo geral de 130 a 145 palavras por minuto. Grave a revelação em bloco próprio.
+
+**Pausas (respiros).** História sem respiro soa como leitura corrida. Marque cada pausa no roteiro e confira com `historia_pausas.py`, que mede e estica os silêncios sem gravar de novo:
+
+| Pausa | Duração | Onde |
+|---|---|---|
+| Curta | 0,25 a 0,4 s | vírgula, itens de uma lista |
+| Normal | 0,5 a 0,7 s | fim de frase |
+| Suspense | 0,75 a 0,9 s | antes do nome, do número ou da resposta |
+| Impacto | 1,0 s (teto) | depois da frase forte ou antes da pergunta |
+
+De 3 a 5 pausas de suspense ou impacto a cada 30 segundos; mais que isso cansa. Durante a pausa a imagem não para: câmera lenta, trilha subindo e, se houver, personagem reagindo. Ajuste as pausas antes de medir os tempos das palavras e de montar as cenas.
 
 ## 3. Voz (papel: narrador)
 - Teste o mesmo trecho em 2 ou 3 vozes, sempre em português, e use **a mesma voz em toda a série**.
