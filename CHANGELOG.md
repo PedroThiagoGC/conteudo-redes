@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.8.0 (24/12/2026)
+- Vídeo de história: jeito de contar que junta mistério e ensino (objeto na abertura, promessa, pistas que voltam, frase isolada, virada por bloco, honestidade e fecho), com ritmo de 130 a 145 palavras por minuto e pausas marcadas.
+- Trilha original de mistério (`historia_trilha_misterio.py`), com tensão por bloco e volume medido em relação à voz.
+- Personagem narrador fixo no canto, com a boca guiada pelos sons medidos no áudio.
+
 ## 0.7.2 (23/12/2026)
 - Vídeo de história: linhas de frases e listas entram no tempo da fala, números com milhar, comparação de dois cartões e câmera melhor em mapas.
 - Aprendizado de narração: o texto puxa o sotaque; blocos curtos e frases brasileiras.

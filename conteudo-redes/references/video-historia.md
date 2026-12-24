@@ -14,6 +14,24 @@ Documentário narrado, 1920x1080, 24 quadros por segundo, sem banco de imagens p
 - Frases curtas, números por extenso, nomes difíceis só quando necessários.
 - Mostre o roteiro com as fontes. Só gere a voz depois do aceite.
 
+### Jeito de contar: mistério que ensina
+Junta duas escolas: a do **enigma** (objeto concreto, promessa e virada no fim) e a do **estudo** (texto ao lado do fato, pistas que voltam e honestidade sobre dúvidas).
+
+| Peça | Como fazer |
+|---|---|
+| Abertura (0 a 20 s) | Um objeto ou uma lista em um lugar concreto, e algo errado com ele. Nada de "neste vídeo" na primeira frase. |
+| Promessa (até 60 s) | Diga 2 ou 3 descobertas e guarde a maior: "no fim, você vai saber quem...". |
+| Pistas plantadas | "Guarda esse nome, ele volta." Plante de 2 a 4 e **pague todas**. Pista sem volta é promessa quebrada. |
+| Frase isolada | Depois do dado forte, repita só o essencial em 1 a 3 palavras e pare: "As três." |
+| Número que se sente | Troque o número seco por uma conta do dia a dia. |
+| Lado a lado | Mostre a regra na tela e confira item por item com o espectador. |
+| Virada por bloco | "Só que tem um detalhe", "mas não termina aí", "agora vem a parte que quase ninguém conta". Não repita a mesma no vídeo. |
+| Honestidade | Lenda é "segundo a lenda"; debate é "os estudiosos ainda discutem". Isso aumenta a confiança. |
+| Respiro | Uma ironia leve, no máximo duas por vídeo. |
+| Fecho | O que fica (1 a 3 lições), frase final que retoma o objeto da abertura, pergunta e gancho do próximo vídeo. |
+
+Tom por momento: abertura baixa e lenta; explicação firme e próxima; revelação mais lenta, com silêncio antes; lição calorosa. Ritmo geral de 130 a 145 palavras por minuto. Marque no roteiro `[pausa 0,8]` antes da revelação e `[pausa 1,2]` depois da frase isolada; grave a revelação em bloco próprio.
+
 ## 3. Voz (papel: narrador)
 - Teste o mesmo trecho em 2 ou 3 vozes, sempre em português, e use **a mesma voz em toda a série**.
 - **Sotaque:** voz sintética de origem estrangeira pode trocar o português do Brasil pelo de Portugal no meio da narração. Grave todos os blocos com a mesma frase de aquecimento bem brasileira antes do texto, corte essa frase depois e meça cada bloco com `historia_sotaque.py`. Abaixo de 35, grave de novo. Nunca misture tomadas de receitas diferentes no mesmo vídeo.
@@ -52,6 +70,10 @@ Modelo em `modelos/video_historia.exemplo.json`. Cada cena tem `ini`, `fim`, `ti
 
 ## 6. Som
 `historia_trilha.py roteiro.json voz trilha.wav` compõe trilha original, efeitos das transições e mar (`"som": "mar"`), abaixa a música sob a voz e normaliza perto de -14 LUFS com pico em -2 dB.
+
+**Clima de mistério:** `historia_trilha_misterio.py` faz bordão grave, cordas, piano distante e pulso, com mais tensão nos blocos de virada. Alvo: música de 12 a 15 dB abaixo da voz enquanto fala, e uns 7 dB acima disso nas pausas. Nunca use a trilha do vídeo de referência: ela tem dono.
+
+**Personagem narrador:** recortado no canto inferior direito o vídeo inteiro, textos e mapas à esquerda. A boca segue os sons medidos no áudio (modelo de fonemas), nunca letras divididas por igual: P, B, M, F e V fecham, A abre, O e U fazem bico.
 
 ## 7. Revisão tela por tela (papel: revisor)
 1. `video_historia.py roteiro.json prova.jpg --quadros ...` com 2 instantes por cena e 3 por tipo de transição, antes de renderizar.
